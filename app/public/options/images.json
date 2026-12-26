@@ -1,0 +1,47 @@
+{
+  "identities.1": {
+    "src": "/options/identity-black.webp",
+    "width": 300,
+    "height": 225
+  },
+  "identities.2": {
+    "src": "/options/identity-blue.webp",
+    "width": 300,
+    "height": 225
+  },
+  "identities.3": {
+    "src": "/options/identity-green.webp",
+    "width": 300,
+    "height": 225
+  },
+  "identities.4": {
+    "src": "/options/identity-purple.webp",
+    "width": 300,
+    "height": 225
+  },
+  "identities.5": {
+    "src": "/options/identity-red.webp",
+    "width": 300,
+    "height": 225
+  },
+  "identities.6": {
+    "src": "/options/identity-yellow.webp",
+    "width": 300,
+    "height": 225
+  },
+  "option.gameMode.1": {
+    "src": "/options/game-mode-heritage.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "option.gameMode.2": {
+    "src": "/options/game-mode-duel.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "option.gameMode.3": {
+    "src": "/options/game-mode-open-market.webp",
+    "width": 1280,
+    "height": 720
+  }
+}
